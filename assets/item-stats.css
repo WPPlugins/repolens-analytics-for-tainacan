@@ -1,0 +1,71 @@
+/* RepoLens – Analytics for Tainacan — acessos na página do item. Herda fonte e cores do tema. */
+.aftn-item-stats {
+  clear: both;
+  margin: 2em 0 1em;
+  padding: 1em 1.25em;
+  border: 1px solid rgba(0, 0, 0, .12);
+  border-radius: 6px;
+  font-size: .95em;
+}
+
+.aftn-item-stats-title {
+  margin: 0 0 .4em;
+  font-size: 1.05em;
+  line-height: 1.3;
+}
+
+.aftn-item-stats p {
+  margin: 0 0 .5em;
+}
+
+.aftn-item-stats-total strong {
+  font-size: 1.6em;
+  line-height: 1;
+}
+
+.aftn-item-stats-total span,
+.aftn-item-stats-sub,
+.aftn-item-stats-more,
+.aftn-item-stats-empty {
+  opacity: .75;
+}
+
+.aftn-item-stats-countries {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: .35em 1.25em;
+  margin: .25em 0 .5em !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+
+.aftn-item-stats-countries li {
+  display: flex;
+  align-items: center;
+  gap: .5em;
+  margin: 0 !important;
+}
+
+.aftn-item-stats .aftn-flag {
+  flex: 0 0 auto;
+  width: 20px;
+  height: 15px;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, .08);
+  object-fit: cover;
+}
+
+.aftn-item-stats .aftn-flag-none {
+  font-size: 16px;
+  line-height: 15px;
+  box-shadow: none;
+}
+
+.aftn-item-stats-country {
+  min-width: 0;
+}
+
+.aftn-item-stats-n {
+  font-variant-numeric: tabular-nums;
+  opacity: .75;
+}
